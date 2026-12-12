@@ -65,5 +65,4 @@ Los modos usan **el mismo mapa, historia, coleccionables, controles y récords**
 La dificultad elegida se muestra en pantalla durante la partida.
 Al pulsar **Shift + R** aparece de nuevo el menú antes de iniciar otra partida.
 
-**Pruebas V15:** compilación Java con sustitutos de JavaFX y comprobación automatizada de menús, vidas de jefes, velocidades, selección con mouse y reinicio seguro.
 
