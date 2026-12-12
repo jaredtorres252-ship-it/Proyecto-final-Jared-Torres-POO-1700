@@ -45,6 +45,6 @@ Uno de los retos técnicos fue controlar el movimiento sobre un mapa más grande
 **Antes de entregar:** sustituir los campos de estudiante, comprobar los recursos usados y verificar una partida completa en la computadora donde se evaluará.
 
 
-## Ampliación V15: selección de dificultad
+## Ampliación: selección de dificultad
 
 Se incorporó un menú inicial que ofrece **Normal** y **Hard**, seleccionables mediante teclado o mouse. En Normal se conservan la vida, velocidad y ataques equilibrados de V14, mientras que Hard reproduce el desafío anterior: enemigos comunes más resistentes, Freezer con 160 PV, Cell con 350 PV y Majin Buu con 950 PV, además de ataques más rápidos. La misma historia de las tres sagas, el mapa Tile Map y los coleccionables se usan en ambos modos. Esta ampliación muestra el uso de condicionales, métodos, clases, herencia y control de eventos de JavaFX.
