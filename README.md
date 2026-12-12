@@ -1,6 +1,6 @@
-# DRAGON BALL: EL ÚLTIMO DESEO — V15 (NORMAL / HARD)
+# DRAGON BALL: EL ÚLTIMO DESEO (NORMAL / HARD)
 
-Videojuego 2D Java + JavaFX, construido a partir del proyecto base del profesor.
+Videojuego 2D Java + JavaFX, construido a partir del proyecto base del LIC.
 
 ## Ejecutar
 
@@ -31,7 +31,6 @@ Videojuego 2D Java + JavaFX, construido a partir del proyecto base del profesor.
 | F1 | Ayuda |
 | **Shift + R** | Volver al selector de dificultad (R sola NO reinicia) |
 
-## Qué cambió en V13
 
 - Caminos obligatorios tanto para Goku como para los enemigos; estos últimos persiguen mediante una búsqueda BFS sobre el mapa.
 - Los bordes del sendero están señalizados en dorado y hay flechas que apuntan hacia el norte.
@@ -46,13 +45,13 @@ Videojuego 2D Java + JavaFX, construido a partir del proyecto base del profesor.
 
 Consultar `INFORME_PROYECTO.pdf` y completar el nombre/curso en la portada. Revisar y adaptar el texto a los cambios propios. Probar una partida completa en Windows: hablar con Bulma, reunir las siete esferas, derrotar los tres jefes, invocar a Shenlong y registrar una puntuación.
 
-**Pruebas técnicas realizadas:** compilación Java con sustitutos de la interfaz JavaFX, conectividad de todos los coleccionables y jefes sobre el mapa, y 15 recorridos de enemigos permaneciendo en los caminos. **Pendiente:** prueba visual de juego completo en Windows.
+**Pruebas técnicas realizadas:** compilación Java con sustitutos de la interfaz JavaFX, conectividad de todos los coleccionables y jefes sobre el mapa, y 15 recorridos de enemigos permaneciendo en los caminos. 
 
 
 
-## Novedad V15: dos dificultades seleccionables
+## Novedad: dos dificultades seleccionables
 
-| Ajuste | NORMAL | HARD (valores originales de V12) |
+| Ajuste | NORMAL | HARD |
 |---|---|---|
 | Freezer | 85 PV | 160 PV |
 | Cell | 145 PV | 350 PV |
@@ -66,7 +65,5 @@ Los modos usan **el mismo mapa, historia, coleccionables, controles y récords**
 La dificultad elegida se muestra en pantalla durante la partida.
 Al pulsar **Shift + R** aparece de nuevo el menú antes de iniciar otra partida.
 
-**Pruebas V15:** compilación Java con sustitutos de JavaFX y comprobación automatizada de menús, vidas de jefes, velocidades, selección con mouse y reinicio seguro. Falta probar el juego gráficamente en Windows.
+**Pruebas V15:** compilación Java con sustitutos de JavaFX y comprobación automatizada de menús, vidas de jefes, velocidades, selección con mouse y reinicio seguro.
 
-## V14: enemigos activos
-Ver `CAMBIOS_V14.txt`. Esta versión corrige el radio de persecución y optimiza las rutas cerca del jugador.
